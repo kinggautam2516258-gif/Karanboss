@@ -1,0 +1,6 @@
+{
+  "name": "GOJO AI",
+  "description": "Futuristic anime-inspired Android voice assistant with Hindi, English, and Hinglish support, configurable Grok/Cloud AI brain, and smart phone automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

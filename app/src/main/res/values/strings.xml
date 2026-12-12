@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">GOJO AI</string>
+    <string name="default_greeting">Yes sir! Gojo is online. Bataiye, aaj kya karna hai?</string>
+    <string name="wake_word_ack">Yes sir! I\'m listening.</string>
+    <string name="core_desc">GOJO AI Holographic Neural Core</string>
+    <string name="status_idle">ONLINE • HEY GOJO STANDBY</string>
+    <string name="status_listening">LISTENING • VOICE STREAM ACTIVE</string>
+    <string name="status_thinking">PROCESSING • NEURAL PLANNING</string>
+    <string name="status_speaking">SPEAKING • VOICE OUTPUT</string>
+    <string name="status_confirm">ACTION READY • AWAITING APPROVAL</string>
+    <string name="input_hint">Ask Gojo anything or give a command…</string>
+    <string name="send_cd">Send command</string>
+    <string name="mic_cd">Toggle voice listening</string>
+    <string name="settings_cd">Open AI and voice settings</string>
+    <string name="memory_cd">Open reminders and action logs</string>
+    <string name="back_cd">Navigate back</string>
+</resources>
